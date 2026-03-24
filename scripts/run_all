@@ -1,0 +1,5 @@
+source("scripts/01_preprocessing.R")
+source("scripts/02_filtering_imputation.R")
+source("scripts/03_visualisation.R")
+
+cat("Full pipeline complete.\n")
